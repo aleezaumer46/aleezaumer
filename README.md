@@ -112,10 +112,8 @@ Right now I'm focused on getting better at building clean end-to-end ML pipeline
       <p><sub>Python · Streamlit · Cloudflare Workers AI · Pillow</sub></p>
     </td>
     <td width="50%" valign="top">
-      <h4><a href="https://github.com/aleezaumer46/Hospital-Management-System">Hospital Management System</a></h4>
-      <a href="https://github.com/aleezaumer46/Hospital-Management-System">
-        <img src="assets/hospital-management-system.png" alt="Hospital Management System Dashboard" width="100%"/>
-      </a>
+      <h4>Hospital Management System <sub>(Private Repository)</sub></h4>
+      <img src="assets/hospital-management-system.png" alt="Hospital Management System Dashboard" width="100%"/>
       <p>A role-based Django Hospital Management System with patient registration (MR numbers), doctor visits &amp; prescriptions, lab workflows, billing &amp; income charts, PDF reports, and a rule-based help assistant.</p>
       <p><sub>Python · Django 5 · Bootstrap 5 · Chart.js · ReportLab</sub></p>
     </td>
