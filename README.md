@@ -103,13 +103,21 @@ Right now I'm focused on getting better at building clean end-to-end ML pipeline
     </td>
   </tr>
   <tr>
-    <td colspan="2" align="center" valign="top">
+    <td width="50%" valign="top">
       <h4><a href="https://github.com/aleezaumer46/multimodal-image-generator">Multimodal AI Image Generator</a></h4>
       <a href="https://github.com/aleezaumer46/multimodal-image-generator">
-        <img src="assets/multimodal-image-generator.png" alt="Multimodal AI Image Generator" width="65%"/>
+        <img src="assets/multimodal-image-generator.png" alt="Multimodal AI Image Generator" width="100%"/>
       </a>
-      <p>A text-to-image Streamlit app connected to Cloudflare Workers AI (SDXL Lightning, SDXL Base, DreamShaper) with sample prompts and PNG export (<a href="https://multimodal-image-generator-gfsde5gu4rdzwvebaf7nqd.streamlit.app/">live app</a>).</p>
+      <p>A text-to-image Streamlit app connected to Cloudflare Workers AI (SDXL Lightning, SDXL Base, DreamShaper) with PNG export (<a href="https://multimodal-image-generator-gfsde5gu4rdzwvebaf7nqd.streamlit.app/">live app</a>).</p>
       <p><sub>Python · Streamlit · Cloudflare Workers AI · Pillow</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/aleezaumer46/Hospital-Management-System">Hospital Management System</a></h4>
+      <a href="https://github.com/aleezaumer46/Hospital-Management-System">
+        <img src="assets/hospital-management-system.png" alt="Hospital Management System Dashboard" width="100%"/>
+      </a>
+      <p>A role-based Django Hospital Management System with patient registration (MR numbers), doctor visits &amp; prescriptions, lab workflows, billing &amp; income charts, PDF reports, and a rule-based help assistant.</p>
+      <p><sub>Python · Django 5 · Bootstrap 5 · Chart.js · ReportLab</sub></p>
     </td>
   </tr>
 </table>
