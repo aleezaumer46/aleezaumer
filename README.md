@@ -54,7 +54,7 @@ Right now I'm focused on getting better at building clean end-to-end ML pipeline
       <a href="https://github.com/aleezaumer46/Loan-Risk-Prediction">
         <img src="assets/loan-risk-prediction.png" alt="Loan Risk Prediction" width="100%"/>
       </a>
-      <p>A 3-layer Artificial Neural Network trained on 252,000 loan records to predict default risk, served through both a Flask web UI and a FastAPI REST API (plus a lightweight NumPy fallback for Vercel).</p>
+      <p>A 3-layer Artificial Neural Network trained on 252,000 loan records to predict default risk, served locally through both a Flask web UI and a FastAPI REST API.</p>
       <p><sub>TensorFlow · Flask · FastAPI · Scikit-learn</sub></p>
     </td>
     <td width="50%" valign="top">
@@ -72,7 +72,7 @@ Right now I'm focused on getting better at building clean end-to-end ML pipeline
       <a href="https://github.com/aleezaumer46/Customer-Churn-Prediction">
         <img src="assets/customer-churn.png" alt="Customer Churn Prediction" width="100%"/>
       </a>
-      <p>Random Forest classifier trained on the Telco Customer Churn dataset with a full preprocessing pipeline and an interactive Streamlit UI (<a href="https://customer-churn-prediction-uudta6ltrruggjnjopgxne.streamlit.app/">live app</a>).</p>
+      <p>Random Forest classifier trained on the Telco Customer Churn dataset with a full preprocessing pipeline and a local interactive Streamlit UI.</p>
       <p><sub>Python · Scikit-learn · Pandas · Streamlit</sub></p>
     </td>
     <td width="50%" valign="top">
@@ -108,7 +108,7 @@ Right now I'm focused on getting better at building clean end-to-end ML pipeline
       <a href="https://github.com/aleezaumer46/multimodal-image-generator">
         <img src="assets/multimodal-image-generator.png" alt="Multimodal AI Image Generator" width="100%"/>
       </a>
-      <p>A text-to-image Streamlit app connected to Cloudflare Workers AI (SDXL Lightning, SDXL Base, DreamShaper) with PNG export (<a href="https://multimodal-image-generator-gfsde5gu4rdzwvebaf7nqd.streamlit.app/">live app</a>).</p>
+      <p>A local text-to-image Streamlit app connected to Cloudflare Workers AI (SDXL Lightning, SDXL Base, DreamShaper) with PNG export.</p>
       <p><sub>Python · Streamlit · Cloudflare Workers AI · Pillow</sub></p>
     </td>
     <td width="50%" valign="top">
